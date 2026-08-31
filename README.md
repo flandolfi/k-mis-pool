@@ -1,3 +1,5 @@
+
+
 Generalizing Downsampling from Regular Data to Graphs
 -----------------------------------------------------
 
@@ -30,6 +32,7 @@ in the project directory:
 | `dist`        | `dist --k 1 --name minnesota --group Gleich`                      | Plot the distance distortions on a graph from the [Suite Sparse Matrix Collection](https://sparse.tamu.edu/). |
 | `profile`     | `profile --k 1 --name europe_osm --group DIMACS10 --device cuda`  | Compute running time and reduction statistics.                                                                |
 | `export`      | `export --name luxembourg_osm --group DIMACS10 --max_k 8`         | Export all the power graphs (up to `max_k`) in DIMACS92 format of a given graph.                              |
+| `weight`      | See `scripts/weight.sh`.                                          | Compute total-weight benchmarks for a graph and a given ordering.                                             |
 
 ### Reproducibility ###
 
